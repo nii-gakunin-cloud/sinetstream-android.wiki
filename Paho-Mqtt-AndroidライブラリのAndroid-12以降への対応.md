@@ -47,4 +47,7 @@ dependencies {
     implementation 'net.sinetstream:pahomqttandroid-bugfix:1.0.0'  // PahoMqttAndroid修正版を使用
 }
 ```
+
+### 修正版
+
 [pahomqttandroid-bugfix-main.zip](https://github.com/nii-gakunin-cloud/sinetstream-android/files/11560152/pahomqttandroid-bugfix-main.zip)
